@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> django form</title>
+    </head>
+        <body>
+            <h1>SIMPLE DJANGO FORM</h1>
+            <form methods="POST">
+                {% csrf_token %}
+                <input type="text" name="username" placeholder="enter your name">
+                <button type="submit">submit</button>
+            </form>
+            <h2>{{result}}</h2>
+        </body>
+
+</html>

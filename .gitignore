@@ -1,0 +1,5 @@
+_pycache_
+db.sqlite3
+hello/migrations
+hello/_pycache_
+settings.py
